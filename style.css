@@ -1,0 +1,84 @@
+
+/* Aplica a todos os elementos da página */
+* {
+    margin: 0; /* Remove qualquer margen padrão */
+    padding: 0; /* Remove espaçamento interno padrão */
+    box-sizing: border-box;
+}
+
+/* Estilo para o corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Define a família de fontes */
+}
+
+/* Estilo para a barra de navegação principal */
+nav {
+    background: #BA0000; /* Define a cor de fundo (vermelho) */
+    padding: 10px;
+    position: fixed; 
+    top: 0;
+    Left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Remove marcadores de lista do menu  */
+nav ul{
+    list-style: none;
+    display: flex;
+}
+
+/* Define que cada item do menu ficará lado a lado */
+nav ul ::first-line {
+    float: left; /* Coloca os itens na horizontal */
+    position: relative; /* Necessário para posicionar submenus de forma absolute */
+}
+
+/* Estilo para os links do senu */
+nav ul li a {
+    display: block;
+    padding: 5px 15px;
+    font-size: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+/* Quando o mouse passa sobre o link */
+nav ul li a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Estilo inicial para submenus */
+nav ul li ul {
+    background: #800000;
+    display: none;
+    position: absolute;
+    top: 40px;
+    left: 8;
+    z-index: 1000;
+}
+
+/* Mostra o submenu quando passa o mouse no iten pai */
+nav ul li:hover ul {
+    display: block;
+}
+
+nav ul li ul li {
+    width: 300px;
+    border-bottom: 1px solid white;
+}
+
+nav ul li ul li a {
+    padding: 10px; /* Espaçamento interno */
+}
+
+nav ul li ul li a:hover {
+    background-color: white; /* Fundo branco */
+    color: black;
+}
+
+.content {
+margin-top: 60px; /* Distância do topo igual a altura do menu */
+padding: 20px; /* Espaçamento interno do conteúdo */
+}
